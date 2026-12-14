@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="TowerData" format=3 uid="uid://cd8txbknw5bi2"]
+
+[ext_resource type="Texture2D" uid="uid://ed7ibhdaij52" path="res://assets/assets/Tesla_Tower.png" id="1_ytqgb"]
+[ext_resource type="Texture2D" uid="uid://nfa6xmmqfat3" path="res://assets/assets/proj_spark.png" id="2_wyd8g"]
+[ext_resource type="PackedScene" uid="uid://b1d2cmom61i5p" path="res://scenes/tesla_tower.tscn" id="3_mtv75"]
+[ext_resource type="Script" uid="uid://4m74udeo8yyo" path="res://scripts/tower_data.gd" id="4_y0a6g"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_mlarl"]
+load_path = "res://.godot/imported/Tesla_Tower.png-072150521b9a7ad46538c8310cdcea6a.ctex"
+
+[resource]
+script = ExtResource("4_y0a6g")
+tower_name = "Tesla"
+texture = SubResource("CompressedTexture2D_mlarl")
+cost = 100
+damage = 3
+fire_rate = 0.6
+icon = ExtResource("1_ytqgb")
+projectile_texture = ExtResource("2_wyd8g")
+scene = ExtResource("3_mtv75")
+chain_count = 3
+ignores_armor = true
+upgrade_costs = Array[int]([110, 200])
+damage_per_level = 1
+fire_rate_per_level = 0.1
+chain_per_level = 1
+metadata/_custom_type_script = "uid://4m74udeo8yyo"

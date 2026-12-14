@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://cm3tnya7h4uli"]
+
+[ext_resource type="PackedScene" uid="uid://5e3gxmo1six6" path="res://scenes/tower.tscn" id="1_onqde"]
+[ext_resource type="Script" uid="uid://g7qjy2t8s1on" path="res://scripts/gold_mine.gd" id="2_6su1p"]
+
+[node name="Tower" unique_id=1314593592 instance=ExtResource("1_onqde")]
+script = ExtResource("2_6su1p")

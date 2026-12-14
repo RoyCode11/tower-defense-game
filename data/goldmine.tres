@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="TowerData" format=3 uid="uid://bqc8aojukdkoo"]
+
+[ext_resource type="PackedScene" uid="uid://cm3tnya7h4uli" path="res://scenes/gold_mine.tscn" id="1_4pgj7"]
+[ext_resource type="Script" uid="uid://4m74udeo8yyo" path="res://scripts/tower_data.gd" id="1_sh6fh"]
+[ext_resource type="Texture2D" uid="uid://cgt3gmjh00kvv" path="res://assets/assets/tower_goldmine.png" id="3_66q8l"]
+
+[resource]
+script = ExtResource("1_sh6fh")
+tower_name = "Gold Mine"
+texture = ExtResource("3_66q8l")
+cost = 125
+tower_range = 0.0
+damage = 0
+scene = ExtResource("1_4pgj7")
+income = 30
+upgrade_costs = Array[int]([100, 175])
+income_per_level = 20
+metadata/_custom_type_script = "uid://4m74udeo8yyo"

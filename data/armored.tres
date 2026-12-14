@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://bvp8s7ikpts68"]
+
+[ext_resource type="Script" uid="uid://bic6x8v8eei3a" path="res://scripts/enemy_data.gd" id="1_kbyw7"]
+[ext_resource type="Texture2D" uid="uid://cqwiq6eu8g4n8" path="res://assets/assets/Armored_Slime.png" id="2_elh5d"]
+
+[resource]
+script = ExtResource("1_kbyw7")
+enemy_name = "Armored"
+texture = ExtResource("2_elh5d")
+max_health = 30
+speed = 50.0
+armor = 2
+gold_reward = 25
+castle_damage = 2
+metadata/_custom_type_script = "uid://bic6x8v8eei3a"

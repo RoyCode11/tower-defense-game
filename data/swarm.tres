@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://2iyo5qc4k7ox"]
+
+[ext_resource type="Script" uid="uid://bic6x8v8eei3a" path="res://scripts/enemy_data.gd" id="1_8s8n2"]
+[ext_resource type="Texture2D" uid="uid://gmi8cndlinyh" path="res://assets/assets/Slime_Swarm.png" id="2_b3w6m"]
+
+[resource]
+script = ExtResource("1_8s8n2")
+enemy_name = "Swarm"
+texture = ExtResource("2_b3w6m")
+max_health = 4
+speed = 110.0
+gold_reward = 2
+metadata/_custom_type_script = "uid://bic6x8v8eei3a"

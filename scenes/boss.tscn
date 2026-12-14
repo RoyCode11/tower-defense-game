@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://cjvtr60sfxg3f"]
+
+[ext_resource type="PackedScene" uid="uid://bfevpnpurujkr" path="res://scenes/enemy.tscn" id="1_dlmty"]
+[ext_resource type="Script" uid="uid://dw5uqqmhxymk" path="res://scripts/boss.gd" id="2_neq0i"]
+
+[node name="Enemy" unique_id=1758866680 instance=ExtResource("1_dlmty")]
+script = ExtResource("2_neq0i")
+ability_cooldown = 6.0
+cast_time = 1.0
+force_ability = ""
+
+[node name="HealthBar" parent="." index="1" unique_id=2132310967]
+position = Vector2(0, -40)
+bar_width = 48.0
+bar_height = 5.0
+
+[node name="StateLabel" type="Label" parent="." index="2" unique_id=266223165]
+offset_left = -50.0
+offset_top = -64.0
+offset_right = 50.0
+offset_bottom = -41.0
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 11
+horizontal_alignment = 1

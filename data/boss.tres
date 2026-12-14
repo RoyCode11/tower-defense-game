@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://b11bp60ejnjcv"]
+
+[ext_resource type="Script" uid="uid://bic6x8v8eei3a" path="res://scripts/enemy_data.gd" id="1_v1fsw"]
+[ext_resource type="Texture2D" uid="uid://qaweukgol4w4" path="res://assets/assets/Amalgam_Slime_Boss.png" id="2_4sek5"]
+
+[resource]
+script = ExtResource("1_v1fsw")
+enemy_name = "Amalgam"
+texture = ExtResource("2_4sek5")
+max_health = 400
+speed = 30.0
+armor = 1
+gold_reward = 200
+castle_damage = 20
+metadata/_custom_type_script = "uid://bic6x8v8eei3a"

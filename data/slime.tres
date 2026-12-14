@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://ms8pa5jo6bgf"]
+
+[ext_resource type="Script" uid="uid://bic6x8v8eei3a" path="res://scripts/enemy_data.gd" id="1_rg8ur"]
+[ext_resource type="Texture2D" uid="uid://d0cp3dq1ixq3x" path="res://assets/assets/Slime_2.png" id="2_jnjrp"]
+
+[resource]
+script = ExtResource("1_rg8ur")
+texture = ExtResource("2_jnjrp")
+metadata/_custom_type_script = "uid://bic6x8v8eei3a"

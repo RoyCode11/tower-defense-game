@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://b1bfoyaf7dnv3"]
+
+[ext_resource type="Script" uid="uid://e4cm8elm4g7u" path="res://scripts/main_menu.gd" id="1_l6cm7"]
+
+[node name="MainMenu" type="Control" unique_id=1119268911]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_l6cm7")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1194574470]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.10876692, 0.18736684, 0.13773942, 1)
+
+[node name="Center" type="CenterContainer" parent="." unique_id=1762782963]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="Center" unique_id=871279799]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="TitleLabel" type="Label" parent="Center/VBox" unique_id=730354780]
+layout_mode = 2
+theme_override_font_sizes/font_size = 56
+text = "Adaptive Siege"
+horizontal_alignment = 1
+
+[node name="SubtitleLabel" type="Label" parent="Center/VBox" unique_id=451367577]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "A tower defense where the boss learns your strategy"
+horizontal_alignment = 1
+
+[node name="StartButton" type="Button" parent="Center/VBox" unique_id=882315442]
+custom_minimum_size = Vector2(220, 48)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 24
+text = "Start"
+
+[node name="ExitButton" type="Button" parent="Center/VBox" unique_id=108572720]
+custom_minimum_size = Vector2(220, 48)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 24
+text = "EXIT"

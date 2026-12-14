@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://coaohnc2gbee7"]
+
+[ext_resource type="Script" uid="uid://c407speui0ktn" path="res://scripts/tower_menu.gd" id="1_3p0co"]
+
+[node name="TowerMenu" type="PanelContainer" unique_id=1967297563]
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_3p0co")
+
+[node name="VBox" type="VBoxContainer" parent="." unique_id=755846869]
+layout_mode = 2
+
+[node name="Header" type="HBoxContainer" parent="VBox" unique_id=276353483]
+layout_mode = 2
+
+[node name="Portrait" type="TextureRect" parent="VBox/Header" unique_id=1664228524]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TitleBox" type="VBoxContainer" parent="VBox/Header" unique_id=391552093]
+layout_mode = 2
+
+[node name="NameLabel" type="Label" parent="VBox/Header/TitleBox" unique_id=1639364371]
+layout_mode = 2
+
+[node name="LevelLabel" type="Label" parent="VBox/Header/TitleBox" unique_id=534919104]
+layout_mode = 2
+
+[node name="StatsLabel" type="RichTextLabel" parent="VBox" unique_id=453473322]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+bbcode_enabled = true
+fit_content = true
+scroll_active = false
+
+[node name="PriorityRow" type="HBoxContainer" parent="VBox" unique_id=2081968471]
+layout_mode = 2
+
+[node name="PrevButton" type="Button" parent="VBox/PriorityRow" unique_id=1357885831]
+layout_mode = 2
+text = "<"
+
+[node name="PriorityLabel" type="Label" parent="VBox/PriorityRow" unique_id=1435627894]
+layout_mode = 2
+size_flags_horizontal = 3
+horizontal_alignment = 1
+
+[node name="NextButton" type="Button" parent="VBox/PriorityRow" unique_id=556803383]
+layout_mode = 2
+text = ">"
+
+[node name="ButtonsRow" type="HBoxContainer" parent="VBox" unique_id=855191590]
+layout_mode = 2
+
+[node name="UpgradeButton" type="Button" parent="VBox/ButtonsRow" unique_id=1551117104]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="SellButton" type="Button" parent="VBox/ButtonsRow" unique_id=1193049510]
+layout_mode = 2
+size_flags_horizontal = 3

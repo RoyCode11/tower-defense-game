@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bfevpnpurujkr"]
+
+[ext_resource type="Script" uid="uid://cpty73racqk4t" path="res://scripts/enemy.gd" id="1_md0e3"]
+[ext_resource type="Texture2D" uid="uid://7kft1y5splhn" path="res://assets/assets/enemy_normal.png" id="2_4ra3w"]
+[ext_resource type="Script" uid="uid://s5uptq6xthtl" path="res://scripts/health_bar.gd" id="3_4ra3w"]
+
+[node name="Enemy" type="PathFollow2D" unique_id=1758866680]
+rotates = false
+loop = false
+script = ExtResource("1_md0e3")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=119008990]
+texture = ExtResource("2_4ra3w")
+
+[node name="HealthBar" type="Node2D" parent="." unique_id=2132310967]
+position = Vector2(0, -22)
+script = ExtResource("3_4ra3w")
+metadata/_custom_type_script = "uid://s5uptq6xthtl"

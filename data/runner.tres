@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://ou571ll8hhn3"]
+
+[ext_resource type="Script" uid="uid://bic6x8v8eei3a" path="res://scripts/enemy_data.gd" id="1_i3ipa"]
+[ext_resource type="Texture2D" uid="uid://b3vtydytbgenu" path="res://assets/assets/Fast_Slime.png" id="2_3xrix"]
+
+[resource]
+script = ExtResource("1_i3ipa")
+enemy_name = "Runner"
+texture = ExtResource("2_3xrix")
+max_health = 7
+speed = 150.0
+gold_reward = 8
+metadata/_custom_type_script = "uid://bic6x8v8eei3a"

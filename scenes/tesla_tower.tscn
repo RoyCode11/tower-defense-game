@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://b1d2cmom61i5p"]
+
+[ext_resource type="PackedScene" uid="uid://5e3gxmo1six6" path="res://scenes/tower.tscn" id="1_icdpn"]
+
+[node name="Tower" unique_id=1314593592 instance=ExtResource("1_icdpn")]

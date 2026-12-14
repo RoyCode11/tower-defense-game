@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="TowerData" format=3 uid="uid://bqgoupmql31fu"]
+
+[ext_resource type="Script" uid="uid://4m74udeo8yyo" path="res://scripts/tower_data.gd" id="1_hgvyb"]
+[ext_resource type="Texture2D" uid="uid://ctmfnpf6eo631" path="res://assets/assets/proj_ice.png" id="1_od2il"]
+[ext_resource type="Texture2D" uid="uid://xhiqrn7ldp0v" path="res://assets/assets/Frost_Tower.png" id="3_b63vf"]
+
+[resource]
+script = ExtResource("1_hgvyb")
+tower_name = "Frost Tower"
+texture = ExtResource("3_b63vf")
+cost = 60
+damage = 1
+fire_rate = 0.8
+projectile_texture = ExtResource("1_od2il")
+slow_factor = 0.5
+slow_duration = 2.0
+upgrade_costs = Array[int]([70, 140])
+fire_rate_per_level = 0.2
+slow_per_level = 0.25
+slow_duration_per_level = -0.5
+metadata/_custom_type_script = "uid://4m74udeo8yyo"
