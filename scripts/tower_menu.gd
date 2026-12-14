@@ -71,7 +71,7 @@ func _stats_text(d: TowerData, now: Dictionary, nxt: Dictionary, maxed: bool) ->
 	var lines: PackedStringArray = []
 	if d.income > 0:
 		lines.append(_line("Income", "%dg" % now["income"], "%dg" % nxt["income"], maxed))
-		lines.append("Paid after each cleared wave" % d.income_interval)
+		lines.append("Paid after each cleared wave")
 		return "\n".join(lines)
 	lines.append(_line("Damage", str(now["damage"]), str(nxt["damage"]), maxed))
 	lines.append(_line("Fire rate", "%.1f/s" % now["fire_rate"], "%.1f/s" % nxt["fire_rate"], maxed))

@@ -11,6 +11,7 @@ var scales_with_waves := true
 const STUN_IMMUNITY := 2.0          
 var min_slow_factor := 0.0         
 var stun_immune_timer := 0.0
+var anim_time := 0.0                    # walk animation position, counted in frames
 
 @onready var sprite: Sprite2D = $Sprite2D
 @onready var health_bar: HealthBar = $HealthBar
@@ -18,6 +19,10 @@ var stun_immune_timer := 0.0
 func _ready() -> void:
 	loop = false
 	sprite.texture = data.texture
+	if data.walk_sheet:
+		sprite.texture = data.walk_sheet
+		sprite.hframes = data.frame_count       # Sprite2D cuts the sheet into this many columns
+		anim_time = randf() * data.frame_count   # random start, so a group doesn't bounce in lockstep
 	speed = data.speed
 	add_to_group("enemies")
 	var mult := GameState.enemy_hp_multiplier if scales_with_waves else 1.0
@@ -37,12 +42,21 @@ func _move(delta: float) -> void:
 			slow_factor = 1.0
 			sprite.self_modulate = Color.WHITE
 	progress += speed * slow_factor * delta
+	_animate(delta)
 	if progress_ratio >= 1.0:
 		Telemetry.record_leak(data.enemy_name)
 		var castle = get_tree().get_first_node_in_group("castle")
 		if castle:
 			castle.take_damage(data.castle_damage)
 		queue_free()
+
+# Steps through the walk sheet at the same pace the enemy moves: slowed enemies animate
+# slower, stunned ones (slow_factor 0) freeze, and a sped-up boss animates faster.
+func _animate(delta: float) -> void:
+	if data.walk_sheet == null or data.frame_count <= 1 or data.speed <= 0.0:
+		return
+	anim_time += delta * data.anim_fps * slow_factor * (speed / data.speed)
+	sprite.frame = int(anim_time) % data.frame_count
 
 func apply_slow(factor: float, duration: float) -> void:
 	if factor <= 0.0:                                  

@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://b1d2cmom61i5p"]
 
 [ext_resource type="PackedScene" uid="uid://5e3gxmo1six6" path="res://scenes/tower.tscn" id="1_icdpn"]
+[ext_resource type="Script" uid="uid://rrvxod6utdwx" path="res://scripts/tesla_tower.gd" id="2_tesla"]
 
 [node name="Tower" unique_id=1314593592 instance=ExtResource("1_icdpn")]
+script = ExtResource("2_tesla")

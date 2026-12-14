@@ -205,6 +205,18 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("10_ya4ey")
 
+[node name="EndArt" type="TextureRect" parent="HUD/EndScreen" unique_id=1825503917]
+unique_name_in_owner = true
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 6
+
 [node name="Dim" type="ColorRect" parent="HUD/EndScreen" unique_id=1634184523]
 layout_mode = 1
 anchors_preset = 15
@@ -212,7 +224,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0, 0, 0, 0.5882353)
+color = Color(0, 0, 0, 0.25)
 
 [node name="Center" type="CenterContainer" parent="HUD/EndScreen" unique_id=2124996956]
 layout_mode = 1
@@ -234,12 +246,25 @@ layout_mode = 2
 [node name="SubtitleLabel" type="Label" parent="HUD/EndScreen/Center/Panel/VBox" unique_id=2058677557]
 layout_mode = 2
 
+[node name="ReportLabel" type="RichTextLabel" parent="HUD/EndScreen/Center/Panel/VBox" unique_id=1384720951]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(640, 380)
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 15
+theme_override_font_sizes/bold_font_size = 17
+bbcode_enabled = true
+
 [node name="Buttons" type="HBoxContainer" parent="HUD/EndScreen/Center/Panel/VBox" unique_id=524359566]
 layout_mode = 2
 
 [node name="RestartButton" type="Button" parent="HUD/EndScreen/Center/Panel/VBox/Buttons" unique_id=1787936379]
 layout_mode = 2
 text = "RESTART"
+
+[node name="MenuButton" type="Button" parent="HUD/EndScreen/Center/Panel/VBox/Buttons" unique_id=1592846307]
+unique_name_in_owner = true
+layout_mode = 2
+text = "MENU"
 
 [node name="ExitButton" type="Button" parent="HUD/EndScreen/Center/Panel/VBox/Buttons" unique_id=1820343867]
 layout_mode = 2

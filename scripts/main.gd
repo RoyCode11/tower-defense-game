@@ -4,6 +4,8 @@ const ENEMY_SCENE := preload("res://scenes/enemy.tscn")
 const TOWER_SCENE := preload("res://scenes/tower.tscn")
 const BOSS_SCENE := preload("res://scenes/boss.tscn")
 const BOSS_DATA := preload("res://data/boss.tres")
+# preload loads the script directly, so it works even before the editor has registered a class_name
+const ThreatPathfinder := preload("res://scripts/threat_pathfinder.gd")
 const GRASS := Vector2i(0, 0)        # positions in tileset.png
 const BUILD_PAD := Vector2i(2, 0)    # old pads still count as buildable
 const TREE := Vector2i(0, 1)
@@ -92,7 +94,12 @@ func _start_boss_fight() -> void:
 	start_button.disabled = true
 	var boss = BOSS_SCENE.instantiate()
 	boss.data = BOSS_DATA
-	lanes.pick_random().add_child(boss)          # later: threat-weighted A* chooses the route
+	# Threat-weighted A* picks the route that avoids the strongest defenses (see threat_pathfinder.gd)
+	var route := ThreatPathfinder.new(ground, lanes).build_boss_path(self, $Portal.global_position, $Castle.global_position)
+	if route == null:
+		push_warning("Boss A* found no route; falling back to a random lane")
+		route = lanes.pick_random()
+	route.add_child(boss)
 	while not get_tree().get_nodes_in_group("enemies").is_empty():
 		await get_tree().create_timer(0.5, false).timeout
 	wave_running = false

@@ -8,3 +8,8 @@ extends Resource
 @export var armor: int = 0           # subtracted from every hit (minimum 1 damage)
 @export var gold_reward: int = 10
 @export var castle_damage: int = 1
+
+@export_group("Animation")
+@export var walk_sheet: Texture2D        # horizontal sprite sheet, one row; replaces `texture` when set
+@export var frame_count: int = 1         # how many frames are in the sheet
+@export var anim_fps: float = 8.0        # frames per second at normal walking speed
